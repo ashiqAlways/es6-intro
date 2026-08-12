@@ -36,3 +36,4 @@ const total = (a, b, c) => a + b + c;
 const result = total(54, 65, 21);
 const digits = [78, 55, 66]
 total(...digits);
+
